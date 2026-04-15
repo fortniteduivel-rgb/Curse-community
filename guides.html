@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curse Community | Guides</title>
+    <meta name="description" content="Curse Community guide library for Sailor Piece builds, loot, weapons, forms, ascension, and progression help.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="topbar" aria-label="Site header">
+            <div class="brand">
+                <a class="brand-mark" href="index.html" aria-label="Go to home page">
+                    <img src="curse-community-avatar.jpeg" alt="Curse Community profile picture">
+                </a>
+                <div class="brand-copy">
+                    <strong>Curse Community</strong>
+                    <span>Sailor Piece community hub</span>
+                </div>
+            </div>
+
+            <nav class="topnav" aria-label="Site navigation">
+                <a href="index.html">Home</a>
+                <a href="live-values.html">Live Values</a>
+                <a class="is-current" href="guides.html">Guides</a>
+                <a href="documents.html">Documents</a>
+            </nav>
+        </header>
+
+        <section class="page-columns" aria-label="Guide page intro">
+            <article class="page-intro-card">
+                <p class="eyebrow">Guide Library</p>
+                <h1>Integrated Community Guides</h1>
+                <div class="hero-copy-stack">
+                    <p>The integrated guide library gives Curse Community members one place to learn the important parts of Sailor Piece without bouncing between scattered notes, old messages, and separate documents. It brings together the routes, upgrade advice, and progression information people need most often.</p>
+                    <p>This page helps players compare damage paths, track materials, understand runes and artifacts, plan weapon upgrades, and follow forms or ascension more clearly. Instead of piecing information together on your own, the guides are organized so people can find answers faster and stay focused on playing.</p>
+                    <p>Whether someone is checking one quick detail or planning a full progression route, the guide library makes the community knowledge easier to search, easier to read, and easier to use.</p>
+                </div>
+            </article>
+
+            <aside class="page-side-card">
+                <div class="stat-card">
+                    <span>Library</span>
+                    <strong>7 integrated guides</strong>
+                    <p>Damage, materials, runes, artifacts, weapons, units, forms, and ascension.</p>
+                </div>
+                <div class="stat-card">
+                    <span>Search</span>
+                    <strong>Fast filtering</strong>
+                    <p>Search by guide title, category, or keywords.</p>
+                </div>
+                <div class="stat-card">
+                    <span>Source Docs</span>
+                    <strong>Original links included</strong>
+                    <p>Every guide page keeps a direct button to its matching original document.</p>
+                </div>
+            </aside>
+        </section>
+
+        <section id="guides" class="guides-layout" aria-label="Curse Community guides">
+            <aside class="guide-dock">
+                <h2>Guide Library</h2>
+                <p>Builds, loot, gear, progression, and late-game routes.</p>
+
+                <div class="guide-search">
+                    <label for="guide-search-input">Find a guide</label>
+                    <input id="guide-search-input" type="search" placeholder="Search damage, materials, weapons, ascension..." autocomplete="off">
+                    <span id="guide-count" class="guide-count">Showing all guides</span>
+                </div>
+
+                <div id="guide-list" class="guide-list" role="tablist" aria-label="Guide list"></div>
+
+                <div id="empty-state" class="empty-state" hidden>
+                    No guide matches that search.
+                </div>
+            </aside>
+
+            <section id="guide-panel" class="guide-panel" aria-label="Active guide" role="tabpanel" tabindex="0">
+                <div class="guide-head">
+                    <div class="guide-head-main">
+                        <p id="guide-kicker" class="guide-kicker">Guide</p>
+                        <h2 id="guide-title">Guide title</h2>
+                        <p id="guide-description" class="guide-description">Guide description.</p>
+                    </div>
+
+                    <a id="guide-source-link" class="guide-source" href="/" target="_blank" rel="noreferrer">Open original doc</a>
+                </div>
+
+                <div id="guide-highlights" class="guide-highlights" aria-label="Guide highlights"></div>
+                <div id="guide-sections" class="guide-sections" aria-label="Guide content"></div>
+            </section>
+        </section>
+    </main>
+
+    <script src="site.js" defer></script>
+    <script src="app.js" defer></script>
+</body>
+</html>
